@@ -41,9 +41,7 @@ int main()
 
 	perimeter = calcPerimeter(length, width);
     area = calcArea(length, width);
-    displayProperties(perimeter, area);
-    cout << "Perimeter: " << perimeter << endl;
-    cout << "Area: " << area << endl;
+	displayProperties(perimeter, area);
 
     std::cout<< "Would you like to process another rectangle?" << std::endl;
     std::cout << "Please enter 'y' for yes or 'n' for no: ";
@@ -71,8 +69,6 @@ int main()
 		perimeter = calcPerimeter(length, width);
 		area = calcArea(length, width);
 		displayProperties(perimeter, area);
-		cout << "Perimeter: " << perimeter << endl;
-		cout << "Area: " << area << endl;
 
 		std::cout << "Would you like to process another rectangle?" << std::endl;
 		std::cout << "Please enter 'y' for yes or 'n' for no: ";
