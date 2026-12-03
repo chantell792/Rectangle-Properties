@@ -53,29 +53,9 @@ int main()
     double width;
     double perimeter;
     double area;
-    char choice;
+	char choice = 'y';
 
 	getLengthWidth(length, width);
-    std::cout << "Enter the length of the rectangle: ";
-    std::cin >> length;
-
-    while (length <= 0)
-	{
-		std::cout << "Please enter a length that is greater than 0.\n";
-        std::cout << "Enter the length of the rectangle: ";
-        std::cin >> length;
-	}
-    
-    std::cout << "Enter the width of the rectangle: ";
-    std::cin >> width;
-
-    while (width <= 0)
-	{
-		std::cout << "Please enter a width that is greater than 0.\n";
-        std::cout << "Enter the width of the rectangle: ";
-        std::cin >> width;
-	}
-
 	perimeter = calcPerimeter(length, width);
     area = calcArea(length, width);
 	displayProperties(perimeter, area);
@@ -85,23 +65,7 @@ int main()
     std::cin >> choice;
 	while (choice == 'y' || choice == 'Y')
 	{
-		std::cout << "Enter the length of the rectangle: ";
-		std::cin >> length;
-		while (length <= 0)
-		{
-			std::cout << "Please enter a length that is greater than 0.\n";
-			std::cout << "Enter the length of the rectangle: ";
-			std::cin >> length;
-		}
-
-		std::cout << "Enter the width of the rectangle: ";
-		std::cin >> width;
-		while (width <= 0)
-		{
-			std::cout << "Please enter a width that is greater than 0.\n";
-			std::cout << "Enter the width of the rectangle: ";
-			std::cin >> width;
-		}
+		getLengthWidth(length, width);
 
 		perimeter = calcPerimeter(length, width);
 		area = calcArea(length, width);
